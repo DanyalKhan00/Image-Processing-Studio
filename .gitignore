@@ -1,0 +1,35 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Build files
+build/
+dist/
+
+# Temporary extracted files
+TEST_EXTRACTED/
+
+# ZIP archives
+*.zip
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+# Executable files
+*.exe
+
+# Local backup file
+main_backup.py

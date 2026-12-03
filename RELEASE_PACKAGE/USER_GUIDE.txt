@@ -1,0 +1,50 @@
+# IMAGE PROCESSING STUDIO
+## User Guide
+
+### About the Application
+Image Processing Studio is a Python and OpenCV-based desktop application with a Tkinter graphical interface.
+
+It allows users to upload images and perform different digital image-processing operations.
+
+### How to Start
+1. Download the application ZIP file.
+2. Extract the ZIP file.
+3. Open the extracted folder.
+4. Double-click ImageProcessingStudio.exe.
+5. The application will open.
+
+### How to Use
+1. Click the Upload Image button.
+2. Select an image from your computer.
+3. Choose an operation from the available categories.
+4. Apply the selected operation.
+5. View the processed image.
+6. Save the result using the Save option.
+
+### Available Features
+- Basic Image Operations
+- Image Enhancement
+- Image Filtering
+- Histogram Analysis
+- Image Segmentation
+- Image Analysis
+
+### Requirements
+- Windows computer
+- No separate Python installation required.
+
+### Important Note
+This application is distributed as a Windows executable. Windows may display a security warning because the application is not digitally signed.
+
+Only run it if you trust its source.
+
+### Developer
+Image Processing Studio
+
+### Technology Used
+- Python
+- OpenCV
+- NumPy
+- Pandas
+- Matplotlib
+- Tkinter
